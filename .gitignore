@@ -1,0 +1,25 @@
+# Executáveis
+robo-conversao-moedas
+*.exe
+
+# Arquivos de build
+/bin/
+/dist/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Air
+tmp/
+
+# Cache
+../../.cache/
